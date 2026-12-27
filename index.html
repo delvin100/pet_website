@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Byte – a tiny desktop pet for Windows</title>
+  <meta name="description" content="Byte is a pixel desktop pet with a music player, a floating YouTube screen, shortcuts and everyday tools.">
+  <meta name="theme-color" content="#0c0f1c">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><i></i><i></i><i></i><div class="grid-lines"></div></div>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="title">
+      <div class="brand">
+        <img src="assets/icon.png" alt="" width="34" height="34">
+        <span>Byte</span>
+        <small>v0.1.1</small>
+      </div>
+
+      <h1 id="title">A tiny friend that <em>lives on your desktop</em></h1>
+      <p class="lead">A pixel pet that keeps you company while you work.</p>
+
+      <div class="stage">
+        <div class="bubble" id="bubble" aria-live="polite">Hi! Click me.</div>
+        <button class="pet" id="pet" type="button" aria-label="Play with the pet">
+          <span class="sprite" id="sprite"></span>
+        </button>
+        <p class="who"><strong id="petName">Byte</strong> · <span id="petRole">Pocket robot coder</span></p>
+      </div>
+
+      <div class="picker" id="picker" role="group" aria-label="Choose a pet"></div>
+
+      <a class="download" href="https://github.com/delvin100/pet_website/releases/latest/download/Byte.exe">
+        <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg>
+        <span><b>Download for Windows</b><small>Free · about 126 MB</small></span>
+      </a>
+    </section>
+
+    <section class="features" aria-label="Features">
+      <article class="card">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11Z"/></svg>
+        <h2>A living pet</h2>
+        <p>Drag, flick or stroke it. It roams, follows your pointer and watches your mouse.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5 6 .7-4.5 4 1.3 6L12 16l-5.3 3.2 1.3-6-4.5-4 6-.7Z"/></svg>
+        <h2>12 characters</h2>
+        <p>Pick a pet, then change its colour, outfit and size to suit your desk.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+        <h2>Music player</h2>
+        <p>YouTube Music search, local files, playlists, radio and lyrics in a speech bubble.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg>
+        <h2>Floating YouTube</h2>
+        <p>A small always-on-top screen with Up next, Watch later and resume. No account.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 24 24"><path d="M3 12h18M6 12l2-7h8l2 7"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/><path d="M10 17h4"/></svg>
+        <h2>Private browser</h2>
+        <p>Tabs and dark pages. History and cookies are forgotten when you close it.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><path d="M16.5 13v7M13 16.5h7"/></svg>
+        <h2>Shortcuts</h2>
+        <p>Open sites, sets of tabs, apps, folders and terminals. Drag them into groups.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>
+        <h2>Focus and tasks</h2>
+        <p>Focus and break timer, plus a to-do list with alarms for the things that matter.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></svg>
+        <h2>Notes and calculator</h2>
+        <p>A notepad that saves itself and a calculator that handles brackets and percentages.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10.5h.01M12 10.5h.01M16 10.5h.01"/></svg>
+        <h2>AI chat</h2>
+        <p>Talk to your pet using your own free-tier Google Gemini API key.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></svg>
+        <h2>Gentle reminders</h2>
+        <p>Water and stretch nudges, battery warnings and the weather in your city.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+        <h2>Projects and AI tools</h2>
+        <p>Open your project folders with Claude Code or Antigravity CLI, on your own plan.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/></svg>
+        <h2>Hotkeys and tray</h2>
+        <p>Show the pet or your shortcuts from any app. Media keys control playback.</p>
+      </article>
+    </section>
+  </main>
+  <script data-goatcounter="https://bytepet.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
